@@ -16,7 +16,8 @@
    "pron": "BÆUG",
    "desc": "L'avant de la coque, la partie qui fend l'eau.",
    "x": 84,
-   "y": 137
+   "y": 137,
+   "role": "Fend les vagues et rejette l'eau sur les côtés, pour que le bateau avance sans embarquer d'eau."
   },
   {
    "id": 2,
@@ -27,7 +28,8 @@
    "pron": "HEKK",
    "desc": "L'arrière de la coque.",
    "x": 336,
-   "y": 136
+   "y": 136,
+   "role": "Porte le gouvernail et la barre : c'est de là qu'on dirige le bateau."
   },
   {
    "id": 3,
@@ -38,7 +40,8 @@
    "pron": "SKROOG",
    "desc": "Le corps du bateau. En bois : des planches clouées ou boulonnées sur des membrures.",
    "x": 240,
-   "y": 153
+   "y": 153,
+   "role": "Fait flotter le bateau et reste étanche. Il porte tout le reste : mâts, pont, équipage."
   },
   {
    "id": 4,
@@ -49,7 +52,8 @@
    "pron": "PLANN-ke",
    "desc": "Chaque planche de la coque. Le calfatage rend les joints étanches.",
    "x": 160,
-   "y": 147
+   "y": 147,
+   "role": "Forme la peau étanche de la coque. Le bois gonfle dans l'eau et les joints calfatés se referment."
   },
   {
    "id": 5,
@@ -60,7 +64,8 @@
    "pron": "SPANNT",
    "desc": "Les « côtes » du bateau, fixées à la quille. Le bordé s'y fixe.",
    "x": 212,
-   "y": 162
+   "y": 162,
+   "role": "Donne sa forme et sa solidité à la coque. Les planches du bordé y sont fixées."
   },
   {
    "id": 6,
@@ -71,7 +76,8 @@
    "pron": "ÇØL",
    "desc": "La poutre qui court tout en bas, de l'avant à l'arrière. C'est la colonne vertébrale du bateau.",
    "x": 210,
-   "y": 184
+   "y": 184,
+   "role": "Donne sa rigidité au bateau et le lest bas. Elle empêche le voilier de dériver et de chavirer sous le vent."
   },
   {
    "id": 7,
@@ -82,7 +88,8 @@
    "pron": "ROOR",
    "desc": "La grande pale à l'arrière qui dirige le bateau.",
    "x": 347,
-   "y": 166
+   "y": 166,
+   "role": "Dirige le bateau : tourné, il dévie l'eau et fait pivoter la coque."
   },
   {
    "id": 8,
@@ -93,7 +100,8 @@
    "pron": "ROOR-pin-ne",
    "desc": "Le levier en bois fixé sur le gouvernail. Sur certains bateaux, on a une roue à la place (« et ratt »).",
    "x": 322,
-   "y": 114
+   "y": 114,
+   "role": "Permet de manœuvrer le gouvernail à la main. On la pousse du côté opposé à la direction voulue."
   },
   {
    "id": 9,
@@ -104,7 +112,8 @@
    "pron": "VANN-lin-ye",
    "desc": "La ligne où l'eau touche la coque.",
    "x": 108,
-   "y": 172
+   "y": 172,
+   "role": "Montre jusqu'où le bateau s'enfonce. Elle sert à vérifier sa charge et son équilibre."
   },
   {
    "id": 10,
@@ -115,7 +124,8 @@
    "pron": "ANN-ker",
    "desc": "Pour s'immobiliser au mouillage. Elle est remontée avec le guindeau (« et ankerspill »).",
    "x": 101,
-   "y": 147
+   "y": 147,
+   "role": "Retient le bateau au fond pour l'immobiliser au mouillage, quand on n'est pas à quai."
   },
   {
    "id": 11,
@@ -126,7 +136,8 @@
    "pron": "FEN-der",
    "desc": "Boudin accroché à la coque pour la protéger à quai.",
    "x": 284,
-   "y": 140
+   "y": 140,
+   "role": "Amortit les chocs entre la coque et le quai ou un autre bateau, pour ne pas abîmer le bois."
   },
   {
    "id": 12,
@@ -135,7 +146,8 @@
    "fr": "une pompe de cale",
    "en": "a bilge pump",
    "pron": "LEN-se-pom-pe",
-   "desc": "Pour vider l'eau qui s'accumule au fond de la coque. Sur un bateau en bois, on la vérifie tous les jours."
+   "desc": "Pour vider l'eau qui s'accumule au fond de la coque. Sur un bateau en bois, on la vérifie tous les jours.",
+   "role": "Évacue l'eau qui entre dans la coque (fuites, pluie, embruns) pour garder le fond sec."
   },
   {
    "id": 13,
@@ -146,7 +158,8 @@
    "pron": "DEKK",
    "desc": "Le plancher du dessus, sur lequel on travaille.",
    "x": 232,
-   "y": 129
+   "y": 129,
+   "role": "Ferme la coque par le dessus et garde l'eau dehors. C'est le plancher de travail, et il porte les mâts et l'accastillage."
   },
   {
    "id": 14,
@@ -157,7 +170,8 @@
    "pron": "ka-HÜTT",
    "desc": "La petite construction sur le pont, qui abrite l'escalier ou la timonerie.",
    "x": 195,
-   "y": 121
+   "y": 121,
+   "role": "Protège l'entrée vers l'intérieur du vent et de l'eau, et abrite la descente."
   },
   {
    "id": 15,
@@ -168,7 +182,8 @@
    "pron": "LÜ-ke",
    "desc": "Ouverture dans le pont pour descendre dans le bateau ou charger du matériel.",
    "x": 111,
-   "y": 121
+   "y": 121,
+   "role": "Permet de descendre dans la coque ou de charger du matériel. Fermée, elle garde l'eau dehors."
   },
   {
    "id": 16,
@@ -179,7 +194,8 @@
    "pron": "SKANN-se",
    "desc": "La bordure pleine au bord du pont, qui protège de l'eau et des chutes.",
    "x": 301,
-   "y": 124
+   "y": 124,
+   "role": "Retient l'eau des vagues et empêche les personnes et le matériel de passer par-dessus bord."
   },
   {
    "id": 17,
@@ -188,7 +204,8 @@
    "fr": "un guindeau",
    "en": "a windlass",
    "pron": "ANN-ker-spill",
-   "desc": "Treuil pour remonter l'ancre et la chaîne."
+   "desc": "Treuil pour remonter l'ancre et la chaîne.",
+   "role": "Remonte l'ancre et sa chaîne sans effort, grâce à un treuil à manivelle ou à moteur."
   },
   {
    "id": 18,
@@ -197,7 +214,8 @@
    "fr": "une bitte d'amarrage",
    "en": "a bollard",
    "pron": "pul-LÆRT",
-   "desc": "Pour attacher le bateau à quai."
+   "desc": "Pour attacher le bateau à quai.",
+   "role": "Point d'attache solide pour les amarres quand le bateau est à quai."
   },
   {
    "id": 19,
@@ -206,7 +224,8 @@
    "fr": "un taquet",
    "en": "a cleat",
    "pron": "KLAMP",
-   "desc": "Pièce en bois ou métal sur laquelle on tourne une manœuvre."
+   "desc": "Pièce en bois ou métal sur laquelle on tourne une manœuvre.",
+   "role": "Bloque un cordage (amarre, écoute, drisse) : on le tourne autour des deux cornes."
   },
   {
    "id": 20,
@@ -215,7 +234,8 @@
    "fr": "un cabillot",
    "en": "a belaying pin",
    "pron": "be-LEG-nings-nag-le",
-   "desc": "Cheville en bois sur laquelle on tourne les manœuvres, sur un bateau traditionnel."
+   "desc": "Cheville en bois sur laquelle on tourne les manœuvres, sur un bateau traditionnel.",
+   "role": "Retient les manœuvres (drisses, écoutes) : on tourne le cordage autour, ce qui le bloque tout en permettant de le défaire vite."
   },
   {
    "id": 21,
@@ -224,7 +244,8 @@
    "fr": "un winch",
    "en": "a winch",
    "pron": "VINNSJ",
-   "desc": "Pour tirer fort sur une écoute ou une drisse."
+   "desc": "Pour tirer fort sur une écoute ou une drisse.",
+   "role": "Démultiplie la force pour tirer ou border un cordage très tendu."
   },
   {
    "id": 22,
@@ -235,7 +256,8 @@
    "pron": "BÆUG-sprüd",
    "desc": "Le mât horizontal qui dépasse à l'avant. Il porte les focs.",
    "x": 40,
-   "y": 119
+   "y": 119,
+   "role": "Allonge l'avant du bateau pour accrocher les focs plus loin : plus de voile et un bateau mieux équilibré."
   },
   {
    "id": 23,
@@ -246,7 +268,8 @@
    "pron": "FOK-ke-mast",
    "desc": "Le mât le plus à l'avant. On dit aussi « formast ».",
    "x": 140,
-   "y": 40
+   "y": 40,
+   "role": "Porte les voiles de l'avant, dont la voile carrée, et les hisse haut dans le vent."
   },
   {
    "id": 24,
@@ -257,7 +280,8 @@
    "pron": "STOOR-mast",
    "desc": "Le mât principal, le plus grand sur la plupart des goélettes.",
    "x": 250,
-   "y": 72
+   "y": 72,
+   "role": "Mât principal : il porte la grand-voile et supporte la plus grosse part de la force du vent."
   },
   {
    "id": 25,
@@ -268,7 +292,8 @@
    "pron": "BOMM",
    "desc": "La grosse pièce de bois horizontale qui tient le bas de la grand-voile.",
    "x": 294,
-   "y": 109
+   "y": 109,
+   "role": "Tient le bas de la grand-voile et permet de régler l'angle de la voile par rapport au vent."
   },
   {
    "id": 26,
@@ -279,7 +304,8 @@
    "pron": "GAFF-fel",
    "desc": "La pièce de bois qui tient le haut de la voile (« voile à corne »).",
    "x": 284,
-   "y": 40
+   "y": 40,
+   "role": "Tient le haut de la voile à corne. Quand on la hisse, la voile se tend."
   },
   {
    "id": 27,
@@ -290,7 +316,8 @@
    "pron": "ROH",
    "desc": "Pièce horizontale qui tient une voile carrée.",
    "x": 168,
-   "y": 64
+   "y": 64,
+   "role": "Tient la voile carrée en travers du mât. On l'oriente pour que la voile prenne bien le vent."
   },
   {
    "id": 28,
@@ -301,7 +328,8 @@
    "pron": "FOR-staag",
    "desc": "Câble qui retient le mât vers l'avant. Les focs y sont hissés.",
    "x": 46,
-   "y": 87
+   "y": 87,
+   "role": "Retient le mât vers l'avant et sert de ligne sur laquelle on hisse les focs."
   },
   {
    "id": 29,
@@ -312,7 +340,8 @@
    "pron": "VANNT",
    "desc": "Câbles qui tiennent le mât sur les côtés. Ils font partie du gréement dormant (« stående rigg »).",
    "x": 162,
-   "y": 112
+   "y": 112,
+   "role": "Tiennent le mât sur les côtés, pour qu'il ne plie pas sous la force du vent."
   },
   {
    "id": 30,
@@ -321,7 +350,8 @@
    "fr": "une drisse",
    "en": "a halyard",
    "pron": "FALL",
-   "desc": "Cordage qui sert à hisser une voile. Il fait partie du gréement courant (« løpende rigg »)."
+   "desc": "Cordage qui sert à hisser une voile. Il fait partie du gréement courant (« løpende rigg »).",
+   "role": "Hisse une voile (ou une vergue) et la maintient en haut."
   },
   {
    "id": 31,
@@ -330,7 +360,8 @@
    "fr": "une écoute",
    "en": "a sheet",
    "pron": "SJØTT",
-   "desc": "Cordage qui sert à régler une voile."
+   "desc": "Cordage qui sert à régler une voile.",
+   "role": "Règle l'angle de la voile par rapport au vent : on la borde (on tend) ou on la choque (on relâche)."
   },
   {
    "id": 32,
@@ -339,7 +370,8 @@
    "fr": "une poulie",
    "en": "a block",
    "pron": "BLOKK",
-   "desc": "Poulie en bois ou métal, qui démultiplie la force."
+   "desc": "Poulie en bois ou métal, qui démultiplie la force.",
+   "role": "Change la direction d'un cordage et, avec plusieurs poulies (palan), démultiplie la force."
   },
   {
    "id": 33,
@@ -348,7 +380,8 @@
    "fr": "un cordage",
    "en": "a rope",
    "pron": "TÆU",
-   "desc": "Le mot général. À bord, on parle plutôt de « fall » ou « skjøt » selon l'usage."
+   "desc": "Le mot général. À bord, on parle plutôt de « fall » ou « skjøt » selon l'usage.",
+   "role": "Sert à attacher, tirer, hisser ou régler. À bord, on choisit sa taille et sa matière selon l'usage."
   },
   {
    "id": 34,
@@ -359,7 +392,8 @@
    "pron": "STOOR-sæil",
    "desc": "La voile principale, sur le grand-mât.",
    "x": 292,
-   "y": 78
+   "y": 78,
+   "role": "Voile principale : elle capte le vent pour faire avancer le bateau et l'aide à tenir son cap."
   },
   {
    "id": 35,
@@ -370,7 +404,8 @@
    "pron": "ROH-sæil",
    "desc": "Voile rectangulaire hissée sur une vergue. Elle donne de la puissance au vent arrière.",
    "x": 140,
-   "y": 80
+   "y": 80,
+   "role": "Donne beaucoup de puissance quand le vent vient de l'arrière."
   },
   {
    "id": 36,
@@ -381,7 +416,8 @@
    "pron": "KLÜ-ver",
    "desc": "La voile triangulaire la plus à l'avant, tendue vers le bout du beaupré.",
    "x": 70,
-   "y": 98
+   "y": 98,
+   "role": "Voile de l'avant : elle tire le bateau, aide à le faire tourner et équilibre la voilure avec les voiles arrière."
   },
   {
    "id": 37,
@@ -392,7 +428,8 @@
    "pron": "FOKK",
    "desc": "La voile triangulaire entre le grand foc et le mât avant.",
    "x": 112,
-   "y": 106
+   "y": 106,
+   "role": "Voile de l'avant : elle ajoute de la puissance, se règle facilement et aide à manœuvrer."
   },
   {
    "id": 38,
@@ -403,7 +440,8 @@
    "pron": "STAAG-sæil",
    "desc": "Voile triangulaire hissée sur un étai, entre les deux mâts.",
    "x": 205,
-   "y": 82
+   "y": 82,
+   "role": "Ajoute de la surface de voile entre les deux mâts et équilibre la voilure."
   },
   {
    "id": 39,
@@ -412,7 +450,8 @@
    "fr": "tribord",
    "en": "starboard",
    "pron": "STÜR-bor",
-   "desc": "Le côté droit du bateau, en regardant vers l'avant."
+   "desc": "Le côté droit du bateau, en regardant vers l'avant.",
+   "role": "Côté droit, vu de l'arrière vers l'avant. Il porte le feu vert, la nuit : cela sert à éviter les collisions."
   },
   {
    "id": 40,
@@ -421,7 +460,8 @@
    "fr": "bâbord",
    "en": "port",
    "pron": "BAA-bor",
-   "desc": "Le côté gauche du bateau, en regardant vers l'avant."
+   "desc": "Le côté gauche du bateau, en regardant vers l'avant.",
+   "role": "Côté gauche, vu de l'arrière vers l'avant. Il porte le feu rouge, la nuit : cela sert à éviter les collisions."
   },
   {
    "id": 41,
@@ -430,7 +470,8 @@
    "fr": "vers l'avant",
    "en": "forward",
    "pron": "for-UUT",
-   "desc": "Vers la proue."
+   "desc": "Vers la proue.",
+   "role": "Indique la direction de la proue. Sert à donner des ordres et à se repérer à bord."
   },
   {
    "id": 42,
@@ -439,7 +480,8 @@
    "fr": "vers l'arrière",
    "en": "aft",
    "pron": "AKK-ter",
-   "desc": "Vers la poupe."
+   "desc": "Vers la poupe.",
+   "role": "Indique la direction de la poupe. Sert à donner des ordres précis à bord."
   },
   {
    "id": 43,
@@ -448,7 +490,8 @@
    "fr": "au vent",
    "en": "windward",
    "pron": "LÜV",
-   "desc": "Le côté d'où vient le vent."
+   "desc": "Le côté d'où vient le vent.",
+   "role": "Côté d'où vient le vent. Il sert à savoir comment régler les voiles et quel côté est le plus exposé."
   },
   {
    "id": 44,
@@ -457,7 +500,8 @@
    "fr": "sous le vent",
    "en": "leeward",
    "pron": "LÉ",
-   "desc": "Le côté opposé au vent."
+   "desc": "Le côté opposé au vent.",
+   "role": "Côté protégé du vent : on s'y abrite. C'est aussi le côté vers lequel le bateau est poussé."
   }
  ]
 }

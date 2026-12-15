@@ -66,6 +66,7 @@ function render(app, data) {
         h('button', { class: 'icon-btn mint', 'aria-label': 'Écouter', onclick: () => speak(sel.no) }, '🔊'),
         h('button', { class: 'icon-btn lilac', 'aria-label': 'Écouter lentement', onclick: () => speak(sel.no, { slow: true }) }, '🐢')),
       h('div', { style: { marginTop: '6px' } }, h('b', null, sel.fr)),
+      h('div', { class: 'role' }, h('b', null, 'À quoi ça sert'), h('p', null, sel.role)),
       h('p', null, sel.desc),
       ...(sel.x == null ? [h('p', { class: 'muted' }, 'Pas dessiné sur le schéma : cherche-le sur le vrai bateau.')] : []));
   }
