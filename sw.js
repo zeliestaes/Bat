@@ -1,6 +1,6 @@
 /* Service worker : application utilisable hors ligne.
    La liste PRECACHE est générée par `node scripts/build-sw.js`. */
-const VERSION = '6ec3435e9a';
+const VERSION = '80e2611f28';
 const CACHE = 'bat-' + VERSION;
 const PRECACHE = ['./'];
 // -- PRECACHE-START

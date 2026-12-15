@@ -1,4 +1,4 @@
-# Båt ⚓
+# Boat ⚓
 
 Application web progressive (PWA) pour apprendre le vocabulaire d'un voilier en bois, en anglais et en français.
 Sans backend, sans dépendance : HTML + CSS + JavaScript. Fonctionne hors ligne, installable sur iPhone.

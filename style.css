@@ -25,7 +25,7 @@ p { margin: 0 0 .6em; } small, .muted { color: var(--ink-soft); }
 .word { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; }
 .word .top { display: flex; align-items: center; gap: 10px; } .word .top .w { flex: 1; } .word .no { font-weight: 800; font-size: 1.1rem; }
 
-/* ---- Båt : anatomie du bateau ---- */
+/* ---- Boat : anatomie du bateau ---- */
 .boat-card { padding: 10px 0 8px; overflow: hidden; }
 .boat-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; margin: 0 10px; }
 .boat-svg { display: block; height: auto; max-width: none; }

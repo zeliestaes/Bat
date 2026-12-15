@@ -13,7 +13,7 @@ async function load() {
 
 
 export function Boat(app) {
-  app.replaceChildren(h('div', { class: 'screen' }, h('h1', null, 'Båt'), h('p', { class: 'muted' }, 'Chargement…')));
+  app.replaceChildren(h('div', { class: 'screen' }, h('h1', null, 'Boat'), h('p', { class: 'muted' }, 'Chargement…')));
   load().then((d) => render(app, d)).catch((e) => {
     app.replaceChildren(h('div', { class: 'screen' }, h('div', { class: 'card' }, h('h2', null, 'Contenu introuvable'), h('p', null, e.message))));
   });
@@ -178,7 +178,7 @@ function render(app, data) {
 
   app.replaceChildren(h('div', { class: 'screen' },
     h('div', { html: DEFS }),
-    h('h1', { style: { marginBottom: '4px' } }, '⚓ Båt'),
+    h('h1', { style: { marginBottom: '4px' } }, '⚓ Boat'),
     h('p', { class: 'muted', style: { marginBottom: '12px' } }, 'Anatomie d\'une goélette en bois. Ton bateau sera un peu différent : on complétera sur place.'),
     photoBox, file,
     h('div', { class: 'card boat-card' }, svgWrap, hint), info, quizBtn,
