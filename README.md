@@ -1,9 +1,9 @@
 # Båt ⚓
 
-Application web progressive (PWA) pour apprendre le vocabulaire d'un voilier en bois, en anglais, norvégien et français.
+Application web progressive (PWA) pour apprendre le vocabulaire d'un voilier en bois, en anglais et en français.
 Sans backend, sans dépendance : HTML + CSS + JavaScript. Fonctionne hors ligne, installable sur iPhone.
 
-- Schéma interactif d'une goélette : on touche une pièce pour voir son nom, sa prononciation, l'audio et une illustration.
+- Schéma interactif d'une goélette : on touche une pièce pour voir son nom, à quoi elle sert et une illustration.
 - 44 mots (coque, mâts et gréement, voiles, pont, directions), à modifier dans `bateau.json`.
 - Quiz : toucher la bonne pièce sur le schéma.
 - Photo du bateau, gardée uniquement sur l'appareil.

@@ -1,6 +1,6 @@
 // Fiche « anatomie du bateau » : schéma interactif d'une goélette à deux mâts + quiz.
 import { h, shuffle } from './util.js';
-import { speak, sfx } from './audio.js';
+import { sfx } from './audio.js';
 import { DEFS, illus } from './illus.js';
 
 let DATA = null;
@@ -44,7 +44,7 @@ function render(app, data) {
     if (!quiz && sel) spotEl(sel.id)?.classList.add('sel');
   }
   function reveal(p) {
-    sel = p; mark(); drawInfo(); speak(p.no);
+    sel = p; mark(); drawInfo();
     const g = spotEl(p.id);
     if (g) {
       const box = svgWrap, scale = box.scrollWidth / 400;
@@ -54,17 +54,14 @@ function render(app, data) {
   function drawInfo() {
     if (quiz) return drawQuiz();
     if (!sel) {
-      info.replaceChildren(h('b', null, 'Touche une pièce du bateau'), h('p', { class: 'muted' }, 'Tu verras son nom en norvégien, en français et en anglais. Pour ce schéma, le bateau regarde vers la gauche.'));
+      info.replaceChildren(h('b', null, 'Touche une pièce du bateau'), h('p', { class: 'muted' }, 'Tu verras son nom en anglais et en français. Pour ce schéma, le bateau regarde vers la gauche.'));
       return;
     }
     info.replaceChildren(
       h('div', { class: 'illus-wrap tap', html: illus(sel), role: 'button', tabindex: '0', 'aria-label': 'Voir où se trouve cette pièce sur le bateau', onclick: () => showWhere(sel) }),
       h('div', { class: 'row' },
         h('div', { style: { flex: 1 } },
-          h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, sel.en),
-          h('div', { class: 'no2' }, sel.no, h('span', { class: 'pron' }, '  ' + sel.pron))),
-        h('button', { class: 'icon-btn mint', 'aria-label': 'Écouter', onclick: () => speak(sel.no) }, '🔊'),
-        h('button', { class: 'icon-btn lilac', 'aria-label': 'Écouter lentement', onclick: () => speak(sel.no, { slow: true }) }, '🐢')),
+          h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, sel.en))),
       h('div', { style: { marginTop: '6px' } }, h('b', null, sel.fr)),
       h('div', { class: 'role' }, h('b', null, 'À quoi ça sert'), h('p', null, sel.role)),
       h('p', null, sel.desc),
@@ -83,11 +80,10 @@ function render(app, data) {
   }
   function drawList() {
     const rows = parts.filter((p) => group === 'all' || p.g === group);
-    list.replaceChildren(...rows.map((p) => h('div', { class: 'word', onclick: () => { if (quiz) return; sel = p; mark(); drawInfo(); speak(p.no); if (p.x != null) reveal(p); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
+    list.replaceChildren(...rows.map((p) => h('div', { class: 'word', onclick: () => { if (quiz) return; sel = p; mark(); drawInfo(); if (p.x != null) reveal(p); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
       h('div', { class: 'top' },
         h('div', { class: 'thumb tap', html: illus(p), role: 'button', 'aria-label': 'Voir où se trouve cette pièce', onclick: (e) => { e.stopPropagation(); if (!quiz) showWhere(p); } }),
-        h('div', { class: 'w' }, h('div', { class: 'no' }, p.en), h('div', null, p.no, h('span', { class: 'pron' }, '  ' + p.pron)), h('small', { class: 'muted' }, p.fr)),
-        h('button', { class: 'icon-btn', 'aria-label': 'Écouter', onclick: (e) => { e.stopPropagation(); speak(p.no); } }, '🔊')))));
+        h('div', { class: 'w' }, h('div', { class: 'no' }, p.en), h('small', { class: 'muted' }, p.fr))))));
   }
 
   // ----- Où est la pièce sur le bateau entier ? -----
@@ -99,7 +95,7 @@ function render(app, data) {
     const bg = h('div', { class: 'modal-bg', onclick: close },
       h('div', { class: 'modal', onclick: (e) => e.stopPropagation() },
         h('div', { class: 'en', style: { fontWeight: 800, fontSize: '1.2rem' } }, p.en),
-        h('div', { class: 'muted', style: { marginBottom: '8px' } }, p.no + ' · où le trouver sur le bateau'),
+        h('div', { class: 'muted', style: { marginBottom: '8px' } }, p.fr + ' · où le trouver sur le bateau'),
         h('div', { html: `<svg class="illus" viewBox="0 0 400 200" role="img" aria-label="Le bateau entier"><rect width="400" height="200" fill="#eef6fb"/><use href="#boat-art"/>${marks}</svg>` }),
         p.wnote ? h('p', { class: 'muted', style: { marginTop: '10px' } }, p.wnote) : null,
         pts.length > 1 ? h('p', { class: 'muted' }, 'Plusieurs endroits sont marqués.') : null,
@@ -111,7 +107,6 @@ function render(app, data) {
   function startQuiz() {
     quiz = { order: shuffle(spots).slice(0, 10), i: 0, score: 0, tries: 0, hint: false, done: false };
     sel = null; mark(); quizBtn.style.display = 'none'; drawInfo();
-    speak(quiz.order[0].no);
   }
   function stopQuiz() { quiz = null; quizBtn.style.display = ''; mark(); drawInfo(); }
   function answer(p) {
@@ -135,7 +130,6 @@ function render(app, data) {
     quiz.i++; quiz.tries = 0; quiz.hint = false;
     svgWrap.querySelectorAll('.spot').forEach((g) => g.classList.remove('ok', 'ko'));
     if (quiz.i >= quiz.order.length) { quiz.done = true; sfx.win(); }
-    else speak(quiz.order[quiz.i].no);
     drawQuiz();
   }
   function drawQuiz() {
@@ -150,8 +144,7 @@ function render(app, data) {
     info.replaceChildren(
       h('small', { class: 'muted' }, `Question ${quiz.i + 1} / ${quiz.order.length}`),
       h('div', { class: 'row' },
-        h('div', { style: { flex: 1 } }, h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, t.en), h('div', { class: 'no2' }, t.no, h('span', { class: 'pron' }, '  ' + t.pron))),
-        h('button', { class: 'icon-btn mint', 'aria-label': 'Écouter', onclick: () => speak(t.no) }, '🔊')),
+        h('div', { style: { flex: 1 } }, h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, t.en))),
       quiz.hint ? h('p', null, '💡 ', t.fr) : h('p', { class: 'muted' }, 'Touche cette pièce sur le schéma.'),
       h('button', { class: 'btn ghost small', onclick: stopQuiz }, 'Arrêter'));
   }

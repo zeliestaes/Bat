@@ -147,7 +147,7 @@
    "fr": "la barre franche",
    "en": "the tiller",
    "pron": "ROOR-pin-ne",
-   "desc": "Le levier en bois fixé sur le gouvernail. Sur certains bateaux, on a une roue à la place (« et ratt »).",
+   "desc": "Le levier en bois fixé sur le gouvernail. Sur certains bateaux, on a une roue à la place.",
    "x": 322,
    "y": 114,
    "role": "Permet de manœuvrer le gouvernail à la main. On la pousse du côté opposé à la direction voulue.",
@@ -185,7 +185,7 @@
    "fr": "l'ancre",
    "en": "the anchor",
    "pron": "ANN-ker",
-   "desc": "Pour s'immobiliser au mouillage. Elle est remontée avec le guindeau (« et ankerspill »).",
+   "desc": "Pour s'immobiliser au mouillage. Elle est remontée avec le guindeau.",
    "x": 101,
    "y": 147,
    "role": "Retient le bateau au fond pour l'immobiliser au mouillage, quand on n'est pas à quai.",
@@ -440,7 +440,7 @@
    "fr": "le mât de misaine (avant)",
    "en": "the foremast",
    "pron": "FOK-ke-mast",
-   "desc": "Le mât le plus à l'avant. On dit aussi « formast ».",
+   "desc": "Le mât le plus à l'avant.",
    "x": 140,
    "y": 40,
    "role": "Porte les voiles de l'avant, dont la voile carrée, et les hisse haut dans le vent.",
@@ -554,7 +554,7 @@
    "fr": "un hauban",
    "en": "a shroud",
    "pron": "VANNT",
-   "desc": "Câbles qui tiennent le mât sur les côtés. Ils font partie du gréement dormant (« stående rigg »).",
+   "desc": "Câbles qui tiennent le mât sur les côtés. Ils font partie du gréement dormant.",
    "x": 162,
    "y": 112,
    "role": "Tiennent le mât sur les côtés, pour qu'il ne plie pas sous la force du vent.",
@@ -573,7 +573,7 @@
    "fr": "une drisse",
    "en": "a halyard",
    "pron": "FALL",
-   "desc": "Cordage qui sert à hisser une voile. Il fait partie du gréement courant (« løpende rigg »).",
+   "desc": "Cordage qui sert à hisser une voile. Il fait partie du gréement courant.",
    "role": "Hisse une voile (ou une vergue) et la maintient en haut.",
    "where": [
     [
@@ -648,7 +648,7 @@
    "fr": "un cordage",
    "en": "a rope",
    "pron": "TÆU",
-   "desc": "Le mot général. À bord, on parle plutôt de « fall » ou « skjøt » selon l'usage.",
+   "desc": "Le mot général. À bord, on parle plutôt de drisse ou d'écoute selon l'usage.",
    "role": "Sert à attacher, tirer, hisser ou régler. À bord, on choisit sa taille et sa matière selon l'usage.",
    "where": [
     [
