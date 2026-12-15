@@ -56,3 +56,11 @@ p { margin: 0 0 .6em; } small, .muted { color: var(--ink-soft); }
 .role { background: #e8f6ee; border-radius: 12px; padding: 10px 14px 2px; margin: 10px 0; }
 .role b { color: #1f6b49; }
 .role p { margin: 2px 0 8px; }
+
+.tap { position: relative; cursor: pointer; }
+.illus-wrap.tap::after { content: '📍 Où est-ce ?'; position: absolute; right: 8px; bottom: 8px; background: rgba(31,51,71,.82); color: #fff; font-size: .78rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+.thumb.tap::after { content: '📍'; position: absolute; right: 2px; bottom: 2px; font-size: .8rem; }
+.modal-bg { position: fixed; inset: 0; background: rgba(31,51,71,.5); z-index: 40; display: grid; place-items: center; padding: 18px; overflow-y: auto; }
+.modal { background: #fff; border-radius: 22px; padding: 18px; width: 100%; max-width: 480px; }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.3s ease-out infinite; }
+@keyframes pulse { from { transform: scale(.6); opacity: 1; } to { transform: scale(1.5); opacity: 0; } }

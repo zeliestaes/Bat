@@ -58,7 +58,7 @@ function render(app, data) {
       return;
     }
     info.replaceChildren(
-      h('div', { class: 'illus-wrap', html: illus(sel) }),
+      h('div', { class: 'illus-wrap tap', html: illus(sel), role: 'button', tabindex: '0', 'aria-label': 'Voir où se trouve cette pièce sur le bateau', onclick: () => showWhere(sel) }),
       h('div', { class: 'row' },
         h('div', { style: { flex: 1 } },
           h('div', { class: 'en', style: { fontSize: '1.4rem', fontWeight: 800 } }, sel.en),
@@ -85,9 +85,26 @@ function render(app, data) {
     const rows = parts.filter((p) => group === 'all' || p.g === group);
     list.replaceChildren(...rows.map((p) => h('div', { class: 'word', onclick: () => { if (quiz) return; sel = p; mark(); drawInfo(); speak(p.no); if (p.x != null) reveal(p); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
       h('div', { class: 'top' },
-        h('div', { class: 'thumb', html: illus(p) }),
+        h('div', { class: 'thumb tap', html: illus(p), role: 'button', 'aria-label': 'Voir où se trouve cette pièce', onclick: (e) => { e.stopPropagation(); if (!quiz) showWhere(p); } }),
         h('div', { class: 'w' }, h('div', { class: 'no' }, p.en), h('div', null, p.no, h('span', { class: 'pron' }, '  ' + p.pron)), h('small', { class: 'muted' }, p.fr)),
         h('button', { class: 'icon-btn', 'aria-label': 'Écouter', onclick: (e) => { e.stopPropagation(); speak(p.no); } }, '🔊')))));
+  }
+
+  // ----- Où est la pièce sur le bateau entier ? -----
+  function showWhere(p) {
+    if (quiz) return;
+    const pts = p.where || [];
+    const marks = pts.map(([x, y]) => `<g transform="translate(${x} ${y})"><circle class="pulse" r="15" fill="none" stroke="#c9783f" stroke-width="3"/><circle r="15" fill="#c9783f" opacity=".18"/><circle r="4" fill="#c9783f"/></g>`).join('');
+    const close = () => bg.remove();
+    const bg = h('div', { class: 'modal-bg', onclick: close },
+      h('div', { class: 'modal', onclick: (e) => e.stopPropagation() },
+        h('div', { class: 'en', style: { fontWeight: 800, fontSize: '1.2rem' } }, p.en),
+        h('div', { class: 'muted', style: { marginBottom: '8px' } }, p.no + ' · où le trouver sur le bateau'),
+        h('div', { html: `<svg class="illus" viewBox="0 0 400 200" role="img" aria-label="Le bateau entier"><rect width="400" height="200" fill="#eef6fb"/><use href="#boat-art"/>${marks}</svg>` }),
+        p.wnote ? h('p', { class: 'muted', style: { marginTop: '10px' } }, p.wnote) : null,
+        pts.length > 1 ? h('p', { class: 'muted' }, 'Plusieurs endroits sont marqués.') : null,
+        h('button', { class: 'btn', style: { marginTop: '8px' }, onclick: close }, 'Fermer')));
+    document.body.append(bg);
   }
 
   // ----- Quiz -----
